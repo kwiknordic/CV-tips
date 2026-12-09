@@ -1,10 +1,11 @@
 # Utbildning
 
-## .NET Fullstack Systemutvecklare, Lexicon
+**.NET Fullstack Systemutvecklare**  
+Lexicon · februari–juni 2026
 
-Under utbildningen utvecklade jag webbapplikationer i C# och arbetade med hela flödet från API-anrop till databas.
+Systemutveckling i C# med inriktning på webb-API:er, SQL och testning.
 
-- I ett bokningsprojekt byggde jag ett REST-API med ASP.NET Core. Jag använde Entity Framework Core för att hämta lediga tider från en SQL-databas och spara nya bokningar.
-- Med xUnit skrev jag tester för två fall i bokningslogiken. En ledig tid skulle gå att boka, och ett nytt försök att boka samma tid skulle avvisas.
+- I ett bokningsprojekt byggde jag ett REST-API i ASP.NET Core. Med Entity Framework Core hämtade jag lediga tider och sparade bokningar i en SQL-databas.
+- Jag skrev tester i xUnit som kontrollerade att en ledig tid gick att boka och att en dubbelbokning avvisades.
 
-AI-moment i kursplanen: Azure AI Fundamentals (AI-900) och praktiska AI-102-labbar.
+**AI-moment i utbildningen:** Azure AI Fundamentals (AI-900) och praktiska AI-102-labbar.
